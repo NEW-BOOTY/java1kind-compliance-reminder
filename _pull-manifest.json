@@ -1,0 +1,136 @@
+{
+  "remote": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER",
+  "files": [
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/CHANGELOG.md",
+      "listed_size": 295,
+      "written_size": 295
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/INSTALL.md",
+      "listed_size": 339,
+      "written_size": 339
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/LICENSE.md",
+      "listed_size": 296,
+      "written_size": 296
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/PRODUCT-ID",
+      "listed_size": 15,
+      "written_size": 15
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/QUICKSTART.md",
+      "listed_size": 233,
+      "written_size": 233
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/README.md",
+      "listed_size": 255,
+      "written_size": 255
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/SECURITY.md",
+      "listed_size": 287,
+      "written_size": 287
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/START-HERE.md",
+      "listed_size": 330,
+      "written_size": 330
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/SUPPORT.md",
+      "listed_size": 258,
+      "written_size": 258
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/VERSION",
+      "listed_size": 6,
+      "written_size": 6
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/install.sh",
+      "listed_size": 673,
+      "written_size": 673
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/migrations/001_initial.sql",
+      "listed_size": 1244,
+      "written_size": 1244
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/requirements.txt",
+      "listed_size": 225,
+      "written_size": 225
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/src/app.py",
+      "listed_size": 7203,
+      "written_size": 7203
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/src/templates/base.html",
+      "listed_size": 3647,
+      "written_size": 3647
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/src/templates/dashboard.html",
+      "listed_size": 893,
+      "written_size": 893
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/src/templates/items.html",
+      "listed_size": 1093,
+      "written_size": 1093
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/src/templates/login.html",
+      "listed_size": 630,
+      "written_size": 630
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/src/templates/report.html",
+      "listed_size": 422,
+      "written_size": 422
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/src/templates/setup.html",
+      "listed_size": 860,
+      "written_size": 860
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/start.sh",
+      "listed_size": 645,
+      "written_size": 645
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/status.sh",
+      "listed_size": 475,
+      "written_size": 475
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/stop.sh",
+      "listed_size": 462,
+      "written_size": 462
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/tests/conftest.py",
+      "listed_size": 589,
+      "written_size": 589
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/tests/test_ms08_app.py",
+      "listed_size": 4139,
+      "written_size": 4139
+    },
+    {
+      "path": "/Volumes/INTELLECTUAL-PROPERTY/*NEW/new/JAVA1KIND-COMMERCIAL-SOFTWARE-PORTFOLIO/MICRO-SAAS-APPLICATIONS/MS08-COMPLIANCE-REMINDER/uninstall.sh",
+      "listed_size": 364,
+      "written_size": 364
+    }
+  ],
+  "skipped": []
+}

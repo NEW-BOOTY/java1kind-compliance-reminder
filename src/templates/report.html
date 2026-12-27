@@ -1,0 +1,12 @@
+<!-- Copyright © 2026 Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Audit Report</h1>
+<div class="card"><table><tr><th>Title</th><th>Category</th><th>Completions</th><th>Last Completed</th><th>Next Due</th><th>Status</th></tr>
+{% for i in items %}<tr><td>{{ i.title }}</td><td>{{ i.category }}</td><td>{{ completions[i.id] }}</td>
+<td>{{ last_done[i.id].strftime('%Y-%m-%d') if last_done[i.id] else 'Never' }}</td>
+<td>{{ next_due.get(i.id, '—') }}</td>
+<td>{% if i.id in next_due and next_due[i.id] < today %}Overdue{% elif i.id in next_due %}Open{% else %}Complete{% endif %}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © 2026 Devin B. Royal. All Rights Reserved. -->

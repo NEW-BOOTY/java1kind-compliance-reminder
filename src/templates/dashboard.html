@@ -1,0 +1,16 @@
+<!-- Copyright © 2026 Devin B. Royal. All Rights Reserved. -->
+{% extends "base.html" %}
+{% block content %}
+<h1>Dashboard</h1>
+<div class="stat-grid">
+  <div class="stat"><div class="num">{{ stats.total }}</div><div class="label">Items</div></div>
+  <div class="stat"><div class="num">{{ stats.completions }}</div><div class="label">Completions</div></div>
+  <div class="stat"><div class="num">{{ stats.overdue }}</div><div class="label">Overdue</div></div>
+  <div class="stat"><div class="num">{{ stats.due_soon }}</div><div class="label">Due This Week</div></div>
+</div>
+<div class="card"><h2 style="font-size:1rem;margin-bottom:.75rem;">Open Schedules (earliest due first)</h2>
+<table><tr><th>Item</th><th>Due Date</th><th>Recurrence</th></tr>
+{% for s in upcoming %}<tr><td>{{ s.item_title }}</td><td>{{ s.due_date }}</td><td>{{ s.recurrence or 'none' }}</td></tr>{% endfor %}
+</table></div>
+{% endblock %}
+<!-- Copyright © 2026 Devin B. Royal. All Rights Reserved. -->
